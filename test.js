@@ -192,7 +192,7 @@ check("theme-color meta present", html.includes('name="theme-color"'));
 check("manifest link present", html.includes('rel="manifest"'));
 check("stick bottom-left, flare bottom-right (no overlap)", html.includes("#stick") && html.includes("#flareBtn") && html.includes("left:14px") && html.includes("right:14px"));
 check("no external URLs in game file", !/https?:\/\/(?!example\.com)[a-z0-9.-]+\//i.test(html.replace(/https:\/\/example\.com\//g, "")) || !html.includes("src=\"http"));
-check("no real-money / store / gambling claims", !/in-app purchase|real money|buy now/i.test(html.replace(/no real money|no store|no gambling/gi, "")));
+check("subscription-only Stripe+PayPal buttons present", html.includes('id="xgo-subscribe"') && html.includes('Subscribe with Stripe — A$20/month') && html.includes('Subscribe with PayPal — A$20/month') && !html.includes('Buy Now'));
 check("particle cap present (performance)", html.includes("parts.length>120"));
 check("zero JS errors during test", jsErrors.length === 0, jsErrors.join("; "));
 
