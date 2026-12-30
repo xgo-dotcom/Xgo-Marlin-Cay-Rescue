@@ -86,6 +86,8 @@ A flare pushes every creature within range away from you. It has a 2-second rech
 - `README.md` — this file
 - `GAME-DESIGN.md` — concept, story, levels, mechanics, art style and publishing notes
 
+Also included in this package: `.editorconfig` · `.gitattributes` · `.github` · `.gitignore` · `BRANCH-PROTECTION.md` · `CHANGELOG.md` · `CODEOWNERS` · `CODE_OF_CONDUCT.md` · `CONTRIBUTING.md` · `LICENSE` · `NOTE-google-play-2026-12-14.md` · `PRIVACY.md` · `SECURITY.md` · `SUPPORT.md` · `android-wrapper` · `generate-art.py` · `google-play-pack.md` · `manifest.json` · `test.js` — support, privacy, security, licence and GitHub permission files where shown. Ask first / pull request only / only moelzy merges; never send passwords, card details or codes.
+
 ## Testing
 
 - `node --check` on the extracted script: **pass**
@@ -141,4 +143,15 @@ Want to help add to this project? See [CONTRIBUTING.md](CONTRIBUTING.md). Contri
 
 ## 🎬 Promo video
 
-[Watch the 5-second Xgo promo for this package](promo.mp4)
+The 5-second Xgo promo video for this package is not included in this local package yet — it will be added before this package is published for sale.
+
+## Support
+
+See `SUPPORT.md` for how to get help, the honest demo/starter limits, and the permission-only contribution rules (ask first, pull request only, only moelzy merges).
+
+See `PRIVACY.md` for what stays on your device, the external checkout/link rules, and the honest demo/starter limits (ask first, pull request only, only moelzy merges).
+
+
+## Package picture
+
+Marlin Cay Rescue uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `index.html`. Image: AI-generated realistic picture — not a photograph. Honest limits: Demo/starter package with honest limits — check the package page for exactly what is included.
